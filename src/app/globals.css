@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+:root {
+  --kbsf-primary: #1a237e;
+  --kbsf-secondary: #f9a825;
+  --kbsf-gold: #ffd700;
+  --kbsf-silver: #c0c0c0;
+  --kbsf-bronze: #cd7f32;
+  --kbsf-dark: #1a1a2e;
+  --kbsf-darker: #16213e;
+}
+
+body {
+  font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+@layer utilities {
+  .tier-unranked { color: #888; }
+  .tier-bronze { color: #cd7f32; }
+  .tier-silver { color: #c0c0c0; }
+  .tier-gold { color: #ffd700; }
+  .tier-platinum { color: #e5e4e2; }
+  .tier-diamond { color: #b9f2ff; }
+  .tier-master { color: #ff6b6b; }
+}
+
+@media print {
+  .no-print { display: none !important; }
+}
